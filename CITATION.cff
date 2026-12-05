@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the Zenodo archive."
+title: "Code for: Ageing, frontal stability, TPJ decline and cardiac response during Go/NoGo fMRI"
+authors:
+  - family-names: "Santhana Gopalan"
+    given-names: "Praghajieeth Raajhen"
+    orcid: "https://orcid.org/0000-0003-4244-485X"
+    affiliation: "University of Jyväskylä"
+  - family-names: "Lenartowicz"
+    given-names: "Agatha"
+    affiliation: "University of California Los Angeles"
+license: MIT
+repository-code: "https://github.com/praajhen/aabc-gonogo-ageing"

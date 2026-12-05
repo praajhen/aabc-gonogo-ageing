@@ -1,0 +1,14 @@
+# AABC Data Use Terms: no data, derived data, participant-level outputs or participant IDs in this repository
+data/
+derivatives/
+results/
+*.nii
+*.nii.gz
+*.npz
+*.zip
+*.md5
+__pycache__/
+.spyproject/
+# group-level results are shared on purpose
+!group_level_results/
+!group_level_results/**
