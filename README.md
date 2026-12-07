@@ -36,8 +36,8 @@ Scripts are in `code/`, in four folders that are run in order (cell by cell in S
 | | `s06_heart_rate_response.py`, `s07_heart_rate_followup.py` | Heart rate FIR curves, early NoGo slowing, Go rise, false-alarm response, age effects | Heart rate results |
 | | `s08_age_inhibition_activation.py` | Age effects in all regions and ROIs, equivalence tests, brain and behaviour, cortical map | Main fMRI results |
 | | `s09_exclusions.py`, `s10_demographics_task.py` | Exclusion counts, Table 1, task details | Methods, Table 1 |
-| `03_robustness_and_supplement` | `s11_physio_noise_robustness.py`, `s12_age_robustness.py`, `s13_final_checks.py`, `s14_motion_robustness.py` | Robustness checks (noise regressors, HRF shape, covariates, ROI selection sample, age coding, spline, framewise displacement) | Supplementary Methods 3 and 5, Figure S1 |
-| | `s15_mediation.py` | Age, right TPJ activation and false alarms | Supplementary Methods 4 |
+| | `s15_mediation.py` | Age, right TPJ activation and false alarms | Run, not reported in the paper |
+| | `s15_mediation.py` | Age, right TPJ activation and false alarms | Run, not reported in the paper |
 | | `s16_table_s1.py`, `s17_subsample_interaction.py`, `s18_check_tpj_selection_sample.py` | Subsample comparison, age x subsample tests, check that the TPJ selection sample lies in the discovery subsample | Table S1, Methods |
 | | `s19_table_s3_and_group_results.py` | Table S3 and the group-level results files | Table S3, Data availability |
 | `04_figures` | `s20_figures.py` | Figure panels | Figures 1, 2b, 3b, 4 and S1 |
